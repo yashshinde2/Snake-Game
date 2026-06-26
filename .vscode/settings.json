@@ -1,0 +1,16 @@
+{
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/**",
+        "C:/msys64/mingw64/include"
+    ],
+    "C_Cpp.default.compilerPath": "C:/msys64/mingw64/bin/g++.exe",
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.cMode": "c11",
+    "C_Cpp.intelliSenseEngine": "default",
+    "editor.formatOnSave": true,
+    "C_Cpp.clang_format_style": "Google",
+    "terminal.integrated.shell.windows": "C:\\msys64\\mingw64\\bin\\bash.exe",
+    "terminal.integrated.shellArgs.windows": [
+        "-l"
+    ]
+}

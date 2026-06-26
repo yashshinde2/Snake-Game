@@ -1,0 +1,45 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Snake Game",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-o",
+                "snake_game.exe",
+                "snake_game_v2.cpp",
+                "-lraylib",
+                "-lwinmm",
+                "-lgdi32",
+                "-lws2_32",
+                "-std=c++17",
+                "-Wall"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "Run Snake Game",
+            "type": "shell",
+            "command": "${workspaceFolder}/snake_game.exe",
+            "dependsOn": "Build Snake Game",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true
+            }
+        }
+    ]
+}
