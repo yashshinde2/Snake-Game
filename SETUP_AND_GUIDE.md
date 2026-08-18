@@ -1,17 +1,17 @@
 # 🐍 Snake Game in C++ - Complete Setup Guide
 
-## Overview
+## Overview -
 A fully functional Snake game built with C++ and Raylib featuring:
-- ✅ Smooth 60 FPS rendering with 10 movement units/sec
-- ✅ Responsive keyboard controls (no lag)
-- ✅ Grid-based movement system
-- ✅ Food spawning and collision detection
-- ✅ Self-collision detection
-- ✅ Wall collision detection
-- ✅ Score tracking
-- ✅ Pause/Resume functionality
-- ✅ Game over handling with restart
-- ✅ Visual grid and color-coded snake segments
+-  Smooth 60 FPS rendering with 10 movement units/sec
+-  Responsive keyboard controls (no lag)
+-  Grid-based movement system
+-  Food spawning and collision detection
+-  Self-collision detection
+-  Wall collision detection
+-  Score tracking
+-  Pause/Resume functionality
+-  Game over handling with restart
+-  Visual grid and color-coded snake segments
 
 ---
 
