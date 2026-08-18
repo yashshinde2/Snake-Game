@@ -1,6 +1,6 @@
 # 🐍 Snake Game in C++ - Complete Setup Guide
 
-## Overview -
+## Overview 
 A fully functional Snake game built with C++ and Raylib featuring:
 -  Smooth 60 FPS rendering with 10 movement units/sec
 -  Responsive keyboard controls (no lag)
